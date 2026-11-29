@@ -49,16 +49,13 @@ Architecture taught constraint satisfaction. PM work taught product judgment. Th
 ## 🚀 This week
 
 <!-- WEEKLY_PROGRESS_START -->
-*Week 2026-W47 (2026-11-16 → 2026-11-22) · 6 projects updated*
+*Week 2026-W48 (2026-11-23 → 2026-11-29) · 3 projects updated*
 
-**🐍 Claude Config** — docs(dataelem-prd): 推送流程固化为五步定位目录，示例命令补 -ParentNode *(9 commits)*
-**⚡ Dsh Desktop Responsive** — Merge PR #6: open the phone drawer on hosts whose sidebar toggle has no marker (0.2.1) *(6 commits)*
-**🐍 Feishu Sync** — feat(push): 新建文档强制 -ParentNode，杜绝平铺 (ref #10) (#11) *(8 commits)*
-**🐍 Invest** — Merge pull request #58 from laiyinyizao007/fix/57-approval-stdin-and-research-profile *(25 commits)*
-**⚡ Awesome Dsh Plugin** — chore: init .github *(49 commits)*
-**📘 Screenshot Match** — chore: init .github *(15 commits)*
+**🐍 Invest** — Merge pull request #102 from laiyinyizao007/feat/auto-approve-default-on *(50 commits)*
+**🐍 Qwen Bisheng Expert** — feat: 授权流程支持免确认与登录等待页 *(50 commits)*
+**📦 Workflow Study** — chore: init .github *(50 commits)*
 
-📄 [Full report →](https://github.com/laiyinyizao007/my-project-management/blob/main/weekly-reports/2026-W47.md)
+📄 [Full report →](https://github.com/laiyinyizao007/my-project-management/blob/main/weekly-reports/2026-W48.md)
 <!-- WEEKLY_PROGRESS_END -->
 
 ---
