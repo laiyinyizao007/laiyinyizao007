@@ -49,13 +49,19 @@ Architecture taught constraint satisfaction. PM work taught product judgment. Th
 ## 🚀 This week
 
 <!-- WEEKLY_PROGRESS_START -->
-*Week 2026-W48 (2026-11-23 → 2026-11-29) · 3 projects updated*
+*Week 2026-W49 (2026-11-30 → 2026-12-06) · 9 projects updated*
 
-**🐍 Invest** — Merge pull request #102 from laiyinyizao007/feat/auto-approve-default-on *(50 commits)*
-**🐍 Qwen Bisheng Expert** — feat: 授权流程支持免确认与登录等待页 *(50 commits)*
-**📦 Workflow Study** — chore: init .github *(50 commits)*
+**🌐 Digital Twin** — feat(pi-service): drop repo cloning, isolate agent credentials, move cron to DSH *(2 commits)*
+**🐍 Claude Config** — docs: 路由表与 README 登记 bitable-task-sync *(3 commits)*
+**🐍 Feishu Sync** — feat(minutes): 新增妙记批量拉取脚本 minutes_pull.py (#13) *(1 commits)*
+**🐍 Invest** — feat(bisheng): 新候选格式写码提示词 + 线上补丁脚本(预演默认,未写线上) (#103) *(1 commits)*
+**🐚 Lovable Research** — docs: 汇报脚本改为官方素材来源表，去掉重绘示意说明 *(50 commits)*
+**📘 Remix Of Lovable Slides** — feat(deck): 去掉全部重绘示意图，管控页改用官方博客的真实界面截帧与截图 *(33 commits)*
+**🐍 Dataelem Work Archive** — archive: 2026-12-05（聊天 1 会议 0 日报 1 其他 3）日报 2026-12-05：妙记无新增，14 次提交 / 5 个仓库 *(20 commits)*
+**📦 Cofco 1130 Review** — chore: init .github *(22 commits)*
+**⚡ Bisheng Desktop** — chore: init .github *(13 commits)*
 
-📄 [Full report →](https://github.com/laiyinyizao007/my-project-management/blob/main/weekly-reports/2026-W48.md)
+📄 [Full report →](https://github.com/laiyinyizao007/my-project-management/blob/main/weekly-reports/2026-W49.md)
 <!-- WEEKLY_PROGRESS_END -->
 
 ---
